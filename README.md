@@ -4,7 +4,7 @@ This is a fun mini-project that displays a custom message or quote based on the 
 
 ## 🔗 Live Demo
 
-👉 [View Today]("https://msdhinesh45.github.io/day-of-the-week/")
+👉 [View Today](https://msdhinesh45.github.io/day-of-the-week/)
 
 
 ## ✨ Features
