@@ -21,8 +21,8 @@ This is a fun mini-project that displays a custom message or quote based on the 
 ## 💻 Tech Used
 
 - HTML5
-- CSS3 (Optional styling)
-- JavaScript (Vanilla JS)
+- CSS3 (Styling)
+- JavaScript
 
 
 ## 🧠 How It Works
